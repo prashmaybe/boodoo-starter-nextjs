@@ -8,8 +8,8 @@
     "start": "next start"
   },
   "dependencies": {
-    "boodoo": "^1.4.3",
-    "haticons": "^1.0.0",
+    "boodoo": "^1.4.4",
+    "haticons": "^1.0.4",
     "next": "^15.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
